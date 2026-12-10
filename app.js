@@ -12,3 +12,4 @@ addBtn.addEventListener("click", () => {
   taskInput.value = "";
 });
 EOF
+// Feature B script update
